@@ -2,9 +2,9 @@
   "cpu_count": 4,
   "disk_total_bytes": 160939618304,
   "disk_free_bytes": 22336135168,
-  "metrics_at": "2026-12-25T19:43:14.2912410Z",
-  "cpu_load_percent": 2,
+  "metrics_at": "2026-12-25T19:43:46.9490714Z",
+  "cpu_load_percent": 6,
   "ram_total_bytes": 17174360064,
   "run_id": "51802279689",
-  "ram_free_bytes": 14075170816
+  "ram_free_bytes": 14073729024
 }
